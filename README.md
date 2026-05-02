@@ -1,5 +1,5 @@
 # Real-Time UAV Tracking System
-
+![alt text](<Screenshot 2026-05-02 153343.png>)
 A Python-based project for real-time object detection and tracking of UAVs (drones) in video files using YOLOv8 and OpenCV. The system processes input videos, detects UAVs frame-by-frame, and outputs an annotated video with tracking overlays.
 
 ## Features
